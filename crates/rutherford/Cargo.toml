@@ -1,0 +1,11 @@
+[package]
+name = "rutherford"
+description = "compile-time permissions system"
+license = "MIT"
+repository = "https://github.com/primiti-ve/rutherford"
+readme = "../../README.md"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rutherford_macros = { path = "../macros", version = "0.1.0" }

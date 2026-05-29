@@ -1,0 +1,4 @@
+/target
+
+*/**/*.stdout
+*/**/*.stderr
